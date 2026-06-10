@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A web page showcasing various HTML media types including images, audio, video, and embedded external media.">
+  <meta name="author" content="Austin Eziulo">
+  <title>HTML Medias</title>
+</head>
+<body>
+  <header>
+    <h1>HTML Media Showcase Web Page</h1>
+    <p><em>Exploring Images, Audio, Video, and External Media in Web Design</em></p>
+
+    <nav aria-label="Main navigation">
+      <h2>Page Navigation</h2>
+      <ul>
+        <li><a href="#image">Images Gallery</a></li>
+        <li><a href="#audio">Audio Section</a></li>
+        <li><a href="#video">Video Section</a></li>
+        <li><a href="#external">External Media Section</a></li>
+      </ul>
+    </nav><hr>
+  </header>
+
+  <main>
+    <section id="image">
+      <h2>Images Gallery</h2>
+      <!--Image Media-->
+      <figure>
+        <img src="media/image/nature.avif" alt="A scenic view of a misty forest valley surrounded by lush green mountains." width="400" height="240">
+        <figcaption>Beautiful natural landscape showcasing the serenity and beauty of the environment.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="media/image/urban.avif" alt="A busy urban street with people walking among modern buildings and city infrastructure." width="400" height="240">
+        <figcaption>Vibrant city life showcasing urban development, architecture, and daily human activity.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="https://images.unsplash.com/photo-1501084817091-a4f3d1d19e07?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y3JlYXRpdmUlMjBhcnR8ZW58MHx8MHx8fDA%3D" alt="A person working on a creative art project with colorful materials spread across a desk." width="400" height="240">
+        <figcaption>Creative workspace highlighting artistic expression, design, and hands-on creativity.</figcaption>
+      </figure>
+    </section>
+
+    <section id="audio">
+      <h2>Audio Section</h2>
+      <!--Audio Media-->
+      <figure>
+        <audio controls loop id="music">
+          <source src="media/audio/Harmony-of-the-Earth-chosic.com_.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <figcaption>Relaxing background music</figcaption>
+      </figure>
+
+      <figure>
+        <audio controls>
+          <source src="media/audio/soundreality-nature-forest-sound-537925.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+
+        <figcaption>Nature sounds (rain, birds, ocean waves)</figcaption>
+      </figure>
+    </section>
+
+    <section id="video">
+      <h2>Video Section</h2>
+      <!--Video Media-->
+      <figure>
+        <video controls width="500" loop>
+          <source src="media/video/13814642_3840_2160_100fps.mp4" type="video/mp4">
+          Your browser does not support the video element.
+        </video>
+        <p>This demonstration video does not contain spoken content.</p>
+        <figcaption>Tech explanation video</figcaption>
+      </figure>
+
+      <figure>
+        <video controls width="500">
+          <source src="media/video/7047257-uhd_3840_2160_25fps.mp4" type="video/mp4">
+          Your browser does not support the video element.
+        </video>
+        <p>This demonstration video does not contain spoken content.</p>
+        <figcaption>Educational visual video</figcaption>
+      </figure>
+    </section>
+
+    <section id="external">
+      <!--External Media-->
+      <h2>External Media Section</h2>
+      <figure>
+        <iframe width="600" height="400" src="https://www.youtube.com/embed/P_xH63rOqPE?si=DFHeCkwD4fRt03nt" title="Educational YouTube Video on HTML Media" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <figcaption>Embedded YouTube Video</figcaption>
+      </figure>
+
+      <figure>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3265.9516454533637!2d7.932100400000001!3d5.8905144!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x105ccf0c02bab4df%3A0x35e68d9c4964dc15!2sUkpa%2FAmachara%20Primary%20School!5e1!3m2!1sen!2sng!4v1780746188941!5m2!1sen!2sng" width="600" height="450" title="Location Map of Ukpa Amachara Primary School" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <figcaption>Embedded Google Map</figcaption>
+      </figure>
+
+      <figure>
+        <embed src="media/document/ThePowerOfNowByEckhartTolle.pdf" type="application/pdf" width="600" height="600" title="Embedded PDF Resource">
+        <figcaption>Embedded PDF Resource</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Austin Eziulo. HTML Media Showcase Project.</p>
+  </footer>
+</body>
+</html>
